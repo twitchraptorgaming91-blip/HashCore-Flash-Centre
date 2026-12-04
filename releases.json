@@ -1,1 +1,42 @@
-{"schema":1,"releases":[{"id":"esp32-rev3-chta","board":"esp32","name":"HashCore CHTA","coins":["CHTA"],"status":"pending","version":null,"manifest":null},{"id":"esp32-rev3-dgb","board":"esp32","name":"HashCore DGB","coins":["DGB"],"status":"pending","version":null,"manifest":null},{"id":"cyd-rev3-triple","board":"cyd","name":"HashCore Triple Coin","coins":["CHTA","DGB","BTC"],"status":"pending","version":null,"manifest":null}]}
+{
+  "schema": 1,
+  "releases": [
+    {
+      "id": "esp32-rev3-chta",
+      "board": "esp32",
+      "name": "HashCore CHTA",
+      "coins": [
+        "CHTA"
+      ],
+      "status": "approved",
+      "version": "public-v1-qualification",
+      "manifest": "manifests/esp32-rev3-chta-public-v1-qualification.json",
+      "sha256": "f669191352a4fd450a85df193c6121622efa38c927cd1b8864063c82c0e7b724"
+    },
+    {
+      "id": "esp32-rev3-dgb",
+      "board": "esp32",
+      "name": "HashCore DGB",
+      "coins": [
+        "DGB"
+      ],
+      "status": "approved",
+      "version": "public-v1-qualification",
+      "manifest": "manifests/esp32-rev3-dgb-public-v1-qualification.json",
+      "sha256": "90a4105005cfc15e5a03073f409aea4e8251d7431d3e3fb6e51ca471223e6dff"
+    },
+    {
+      "id": "cyd-rev3-triple",
+      "board": "cyd",
+      "name": "HashCore Triple Coin",
+      "coins": [
+        "CHTA",
+        "DGB",
+        "BTC"
+      ],
+      "status": "pending",
+      "version": null,
+      "manifest": null
+    }
+  ]
+}
