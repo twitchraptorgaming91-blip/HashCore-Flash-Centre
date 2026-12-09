@@ -1,0 +1,17 @@
+{
+  "name": "HashCore Triple Coin",
+  "version": "public-v1.0.1",
+  "new_install_prompt_erase": true,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "../firmware/cyd-rev3-triple-V1.0.1.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
