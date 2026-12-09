@@ -35,9 +35,9 @@
         "BTC"
       ],
       "status": "approved",
-      "version": "public-v1",
-      "manifest": "manifests/cyd-rev3-triple-public-v1.json",
-      "sha256": "51f1bbde8888c9093bb7d365253e5b045cf58af7f0c3816254b21563e7c37dda"
+      "version": "public-v1.0.1",
+      "manifest": "manifests/cyd-rev3-triple-public-v1.0.1.json",
+      "sha256": "e0ba6220268a8f5b27fe866ed0ad306a789081dbad728977ff7609975dfb632c"
     }
   ]
 }
